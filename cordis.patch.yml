@@ -1,0 +1,3 @@
+- insert:
+    - id: voice-router
+      name: dsh-voice-router
