@@ -118,7 +118,7 @@ curl -s -X POST http://127.0.0.1:18789/prompt \
 
 ## 实测环境与边界
 
-- Windows 桌面版 DSH 实测：最近一次完整收发验证 2026-12-25；0.4.0-rc.2 上可正常加载监听。依赖宿主提供 `typertGateway`（`session.state` / `session.prompt` / `session.wait`）；没有该服务的宿主会得到 503。
+- Windows 桌面版 DSH 0.4.x 实测（0.4.0-rc.1 / 0.4.0-rc.2，声明兼容范围 `>=0.4.0-rc.1 <0.5.0-0`）。依赖宿主提供 `typertGateway`（`session.state` / `session.prompt` / `session.wait`）；没有该服务的宿主会得到 503。
 - 语音轮次可能长达数分钟：服务端已关闭 Node 默认的 5 分钟 `requestTimeout`，等待上限默认 850 秒。
 - 只取最终文字回复：工具调用的中间输出不算最终回复；一轮被阻塞/中断时按 `reason` 如实返回。
 - 日志只记录会话编号前缀、结果原因与回复字数，不记录对话内容。
