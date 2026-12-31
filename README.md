@@ -127,3 +127,11 @@ curl -s -X POST http://127.0.0.1:18789/prompt \
 ## 许可证
 
 MIT © 2026 2q366
+
+## 展示图（示意图）
+
+以下为 AI 生成的示意图，并非实际运行画面。
+
+![语音路由流程示意](assets/screenshots/01-voice-router-flow.png)
+
+![语音波形转为消息并返回回复示意](assets/screenshots/02-voice-router-reply.png)
