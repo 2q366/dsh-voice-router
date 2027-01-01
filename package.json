@@ -1,6 +1,6 @@
 {
   "name": "dsh-voice-router",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "description": "Loopback-only voice routing endpoint: sends a voice task into an existing DSH session and waits for its final assistant reply. 仅监听本机的语音路由：把一句话送进已有 DSH 会话并带回最终回复。",
   "author": "2q366",

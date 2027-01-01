@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "语音路由",
-    "description": "仅监听本机回环地址（默认 127.0.0.1:18789）的 HTTP 桥：把语音转写文本以排队或插队方式送进已有的 DSH 会话，等本轮结束返回最终助手回复，用 Bearer 密钥鉴权，未配置密钥时一律拒绝。可用 DSH_VOICE_ROUTER_PORT、DSH_VOICE_ROUTER_ENV_FILE、DSH_VOICE_ROUTER_LOG 配置。"
+    "description": "仅监听本机（默认 127.0.0.1:18789）的语音 HTTP 桥：把文本以排队或插队方式送进已有的 DSH 会话，等本轮结束返回最终助手回复；Bearer 密钥鉴权，未配置密钥时一律拒绝。端口、密钥文件和日志路径可用环境变量配置。"
   }
 }
